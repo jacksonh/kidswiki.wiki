@@ -1,2 +1,3 @@
-* [Virtual Field Trip - Amazon Rainforest](https://www.youtube.com/watch?v=JEsV5rqbVNQ): Video about the rain forest. Pretty pictures of plants and animals from the Amazon Rain forest. Good introduction. Many new things to learn about the rain forest!
-* [Explore the Rain forest! | Ecology for Kids](https://www.youtube.com/watch?v=KMdD6TTDZ_g): Another rain forest video. Shows lots of different animals, talks about warm and cool rain forests.
+* [Virtual Field Trip - Amazon Rainforest](https://www.youtube.com/watch?v=JEsV5rqbVNQ): Video about the rainforest. Pretty pictures of plants and animals from the Amazon Rainforest. Good introduction. Many new things to learn about the rainforest!
+* [Explore the Rain forest! | Ecology for Kids](https://www.youtube.com/watch?v=KMdD6TTDZ_g): Another rainforest video. Shows lots of different animals, talks about warm and cool rain forests.
+* [The Tropical Rainforest Biome Facts](https://www.youtube.com/watch?v=FK_j4BtX3So): Has lots of facts about the plants that live in the tropical rainforest. Talks about the different layers of the rainforest.
