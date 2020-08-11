@@ -1,1 +1,2 @@
 * [Virtual Field Trip - Amazon Rainforest](https://www.youtube.com/watch?v=JEsV5rqbVNQ): Video about Rain forests. Pretty pictures of plants and animals from the Amazon Rain Forest. Good introduction. Many new things to learn about the rain forest!
+* [https://www.youtube.com/watch?v=KMdD6TTDZ_g](https://www.youtube.com/watch?v=KMdD6TTDZ_g): Another Rain Forest video. Shows lots of different animals, talks about warm and cool Rain Forests.
